@@ -8,7 +8,7 @@
     "dev": "nodemon server.js",
     "seed": "node seeds/seed.js",
     "build": "cd ../frontend && npm install && npm run build",
-    "postinstall": "cd ../frontend && npm install && npm run build"
+    
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
